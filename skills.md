@@ -1,12 +1,13 @@
 ---
 layout: default
+permalink: /skills/
 title: "Skills"
 ---
 
-# 🛠️ Skills & Tech Stack
+# Skills & Tech Stack
 
 ### Languages & Frameworks
-- Golang, Java 8–17, Kotlin
+- Golang, Java, Kotlin
 - Spring Boot, Hibernate, Lucene, jOOQ
 
 ### Tools & Platforms
@@ -17,4 +18,4 @@ title: "Skills"
 - Postgres, MongoDB, Oracle
 
 ### Practices
-- Microservices Architecture, TDD, CI/CD, REST API Design, Concurrency, XP Programming
+- Microservices Architecture, TDD, CI/CD, REST API Design, Concurrency, Extreme Programming

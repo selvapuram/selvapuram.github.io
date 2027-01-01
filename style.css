@@ -1,0 +1,58 @@
+:root{--ink:#172e37;--green:#116656;--line:#d7ddd6;--muted:#496068;--paper:#fbfaf5}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6%;max-width:1320px;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover,.mark span,.reading a{color:var(--green)}
+a:focus-visible{outline:3px solid #c46b32;outline-offset:5px}
+.skip{position:absolute;top:-100px;background:white;padding:10px}
+.skip:focus{top:0}
+header,nav,footer,footer div,.actions,.actions a,.section-title,.label{display:flex;align-items:center}
+header,footer,.section-title{justify-content:space-between}
+header{height:88px;border-bottom:1px solid var(--line)}
+.mark,h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.04;margin:0;font-weight:400;letter-spacing:-.045em}
+.mark{font-weight:bold;font-size:34px;letter-spacing:-.08em}
+nav,footer div{gap:clamp(16px,3vw,40px)}
+nav,.actions,.section-title a{font-size:15px;font-weight:500}
+.contact{border:1px solid #9faea8;border-radius:8px;padding:8px 16px}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(48px,5.3vw,84px) 0}
+.hero img{width:105%;height:auto;margin-left:-2%;pointer-events:none}
+.label{font:600 12px/1.5 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.11em;color:var(--green)}
+i{width:8px;height:8px;background:#27846a;border-radius:100%;margin-right:11px}
+.hero h1{font-size:clamp(52px,6.45vw,88px);line-height:.98;margin:21px 0}
+.role{font-size:clamp(22px,2vw,28px);font-weight:500;margin:0;letter-spacing:-.03em;color:var(--green)}
+.intro{max-width:455px;color:var(--muted);font-size:18px;margin:12px 0 28px}
+.actions{gap:28px}
+.actions a{gap:9px}
+.primary{padding:12px 20px;border-radius:8px;color:white;background:var(--green)}
+.primary span{margin-left:7px;font-size:20px;line-height:1}
+.primary:hover{background:var(--ink);color:white}
+#work{border-top:1px solid var(--line);padding:36px 0 50px}
+.section-title{margin-bottom:20px}
+.section-title a{color:var(--green)}
+h2{font-size:40px}
+.project{display:grid;grid-template-columns:auto 1fr auto auto;gap:24px;padding:26px 0;align-items:center;border-top:1px solid var(--line)}
+.badge{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font:bold 21px Arial;letter-spacing:-1px}
+.bild{background:#d82221;color:white;font:900 23px Impact,"Arial Narrow",sans-serif;letter-spacing:-1.6px}
+.fresh{background:#c6ed74;color:#183825;font:bold 24px Georgia}
+.bank{background:#97ddd5;color:#102d32}
+h3{font-size:clamp(23px,2.25vw,32px);margin-top:5px;letter-spacing:-.03em}
+.domain,footer{font-size:14px;color:var(--muted)}
+.arrow{font-size:23px}
+footer{border-top:1px solid var(--line);padding:28px 0 42px}
+.reading{max-width:730px;margin:60px auto 90px;font-size:18px}
+.reading h1{font-size:clamp(42px,5vw,66px);margin-bottom:26px}
+.reading h2,.reading h3{margin:38px 0 14px;font-size:30px}
+.reading a{text-decoration:underline;text-underline-offset:4px}
+.reading .label{margin-top:42px}
+.summary{font-size:22px;color:var(--muted)}
+hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+@media(max-width:760px){
+header{height:74px}.mark{font-size:27px}nav,.section-title a{font-size:13px}.contact{padding:6px 9px}
+.hero{display:block;padding:40px 0 20px}.hero h1{font-size:min(12.8vw,78px)}
+.hero img{display:block;margin:10px auto 0;width:95%;max-width:420px}
+.intro{font-size:16px}.actions{gap:20px}.primary{padding:12px 15px}
+h2{font-size:31px}.domain{display:none}.project{grid-template-columns:auto 1fr auto;gap:14px}
+.badge{width:44px;height:44px;font-size:18px}.label{font-size:11px}
+footer{align-items:flex-start;flex-direction:column;gap:10px}.reading{margin:40px auto}
+}
+@media(max-width:390px){nav{gap:10px}.contact{border:none;padding:0}.section-title a{font-size:12px}.actions{font-size:14px}}

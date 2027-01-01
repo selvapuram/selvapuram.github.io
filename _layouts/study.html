@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<a href="/#work">← Selected work</a>
+<article>
+  <p class="label">{{ page.company }} / {{ page.domain }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="summary">{{ page.summary }}</p>
+  {{ content }}
+  <hr>
+  <a href="{{ page.next_url }}">Next case study · {{ page.next_company }} →</a>
+</article>
